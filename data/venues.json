@@ -1,0 +1,395 @@
+[
+  {
+    "id": "v01",
+    "name": "Bastide des Oliviers",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "nearest_city": "Aix-en-Provence",
+    "capacity_min": 15,
+    "capacity_max": 40,
+    "bedrooms": 22,
+    "price_per_person_per_night_eur": 185,
+    "meeting_rooms": 2,
+    "activities": [
+      "dégustation de vins",
+      "yoga",
+      "randonnée",
+      "cours de cuisine"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-03-01",
+        "end": "2027-03-10"
+      }
+    ]
+  },
+  {
+    "id": "v02",
+    "name": "Mas de la Sainte-Victoire",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "nearest_city": "Aix-en-Provence",
+    "capacity_min": 30,
+    "capacity_max": 80,
+    "bedrooms": 45,
+    "price_per_person_per_night_eur": 210,
+    "meeting_rooms": 3,
+    "activities": [
+      "team building",
+      "vélo",
+      "dégustation de vins",
+      "spa"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-06-14",
+        "end": "2027-06-20"
+      }
+    ]
+  },
+  {
+    "id": "v03",
+    "name": "Domaine des Calanques",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "nearest_city": "Cassis",
+    "capacity_min": 10,
+    "capacity_max": 25,
+    "bedrooms": 14,
+    "price_per_person_per_night_eur": 260,
+    "meeting_rooms": 1,
+    "activities": [
+      "voile",
+      "kayak",
+      "randonnée"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v04",
+    "name": "Château de la Garonne",
+    "region": "Nouvelle-Aquitaine",
+    "nearest_city": "Bordeaux",
+    "capacity_min": 20,
+    "capacity_max": 60,
+    "bedrooms": 32,
+    "price_per_person_per_night_eur": 195,
+    "meeting_rooms": 2,
+    "activities": [
+      "dégustation de vins",
+      "vélo",
+      "golf",
+      "team building"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-09-06",
+        "end": "2027-09-19"
+      }
+    ]
+  },
+  {
+    "id": "v05",
+    "name": "Villa Océane",
+    "region": "Nouvelle-Aquitaine",
+    "nearest_city": "Biarritz",
+    "capacity_min": 10,
+    "capacity_max": 30,
+    "bedrooms": 16,
+    "price_per_person_per_night_eur": 240,
+    "meeting_rooms": 1,
+    "activities": [
+      "surf",
+      "yoga",
+      "spa"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-07-10",
+        "end": "2027-08-22"
+      }
+    ]
+  },
+  {
+    "id": "v06",
+    "name": "Domaine du Périgord Noir",
+    "region": "Nouvelle-Aquitaine",
+    "nearest_city": "Sarlat-la-Canéda",
+    "capacity_min": 25,
+    "capacity_max": 70,
+    "bedrooms": 38,
+    "price_per_person_per_night_eur": 150,
+    "meeting_rooms": 2,
+    "activities": [
+      "cours de cuisine",
+      "randonnée",
+      "kayak",
+      "team building"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v07",
+    "name": "Manoir de Kerloc'h",
+    "region": "Bretagne",
+    "nearest_city": "Saint-Malo",
+    "capacity_min": 12,
+    "capacity_max": 35,
+    "bedrooms": 18,
+    "price_per_person_per_night_eur": 170,
+    "meeting_rooms": 1,
+    "activities": [
+      "voile",
+      "randonnée",
+      "kayak"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v08",
+    "name": "Domaine de Brocéliande",
+    "region": "Bretagne",
+    "nearest_city": "Rennes",
+    "capacity_min": 40,
+    "capacity_max": 120,
+    "bedrooms": 65,
+    "price_per_person_per_night_eur": 135,
+    "meeting_rooms": 4,
+    "activities": [
+      "team building",
+      "randonnée",
+      "équitation",
+      "vélo"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-05-24",
+        "end": "2027-05-30"
+      }
+    ]
+  },
+  {
+    "id": "v09",
+    "name": "Château des Falaises",
+    "region": "Normandie",
+    "nearest_city": "Étretat",
+    "capacity_min": 15,
+    "capacity_max": 45,
+    "bedrooms": 24,
+    "price_per_person_per_night_eur": 205,
+    "meeting_rooms": 2,
+    "activities": [
+      "randonnée",
+      "golf",
+      "spa"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v10",
+    "name": "Haras du Pays d'Auge",
+    "region": "Normandie",
+    "nearest_city": "Deauville",
+    "capacity_min": 20,
+    "capacity_max": 50,
+    "bedrooms": 28,
+    "price_per_person_per_night_eur": 225,
+    "meeting_rooms": 2,
+    "activities": [
+      "équitation",
+      "golf",
+      "cours de cuisine"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-08-01",
+        "end": "2027-08-15"
+      }
+    ]
+  },
+  {
+    "id": "v11",
+    "name": "Chalet des Aravis",
+    "region": "Auvergne-Rhône-Alpes",
+    "nearest_city": "Annecy",
+    "capacity_min": 10,
+    "capacity_max": 28,
+    "bedrooms": 15,
+    "price_per_person_per_night_eur": 280,
+    "meeting_rooms": 1,
+    "activities": [
+      "ski",
+      "randonnée",
+      "spa",
+      "yoga"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-02-06",
+        "end": "2027-03-07"
+      }
+    ]
+  },
+  {
+    "id": "v12",
+    "name": "Domaine du Lac Bleu",
+    "region": "Auvergne-Rhône-Alpes",
+    "nearest_city": "Annecy",
+    "capacity_min": 30,
+    "capacity_max": 90,
+    "bedrooms": 50,
+    "price_per_person_per_night_eur": 230,
+    "meeting_rooms": 3,
+    "activities": [
+      "voile",
+      "kayak",
+      "vélo",
+      "team building"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v13",
+    "name": "Château du Beaujolais",
+    "region": "Auvergne-Rhône-Alpes",
+    "nearest_city": "Lyon",
+    "capacity_min": 20,
+    "capacity_max": 55,
+    "bedrooms": 30,
+    "price_per_person_per_night_eur": 175,
+    "meeting_rooms": 2,
+    "activities": [
+      "dégustation de vins",
+      "cours de cuisine",
+      "vélo"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v14",
+    "name": "Mas des Cévennes",
+    "region": "Occitanie",
+    "nearest_city": "Montpellier",
+    "capacity_min": 12,
+    "capacity_max": 32,
+    "bedrooms": 17,
+    "price_per_person_per_night_eur": 145,
+    "meeting_rooms": 1,
+    "activities": [
+      "randonnée",
+      "kayak",
+      "yoga"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v15",
+    "name": "Château Cathare",
+    "region": "Occitanie",
+    "nearest_city": "Carcassonne",
+    "capacity_min": 25,
+    "capacity_max": 75,
+    "bedrooms": 40,
+    "price_per_person_per_night_eur": 160,
+    "meeting_rooms": 3,
+    "activities": [
+      "team building",
+      "dégustation de vins",
+      "randonnée"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-04-19",
+        "end": "2027-04-25"
+      }
+    ]
+  },
+  {
+    "id": "v16",
+    "name": "Domaine de la Camargue",
+    "region": "Occitanie",
+    "nearest_city": "Nîmes",
+    "capacity_min": 15,
+    "capacity_max": 40,
+    "bedrooms": 21,
+    "price_per_person_per_night_eur": 190,
+    "meeting_rooms": 0,
+    "activities": [
+      "équitation",
+      "vélo",
+      "yoga"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v17",
+    "name": "Château de la Côte d'Or",
+    "region": "Bourgogne-Franche-Comté",
+    "nearest_city": "Beaune",
+    "capacity_min": 20,
+    "capacity_max": 60,
+    "bedrooms": 34,
+    "price_per_person_per_night_eur": 215,
+    "meeting_rooms": 2,
+    "activities": [
+      "dégustation de vins",
+      "cours de cuisine",
+      "vélo",
+      "golf"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v18",
+    "name": "Abbaye du Morvan",
+    "region": "Bourgogne-Franche-Comté",
+    "nearest_city": "Autun",
+    "capacity_min": 10,
+    "capacity_max": 30,
+    "bedrooms": 16,
+    "price_per_person_per_night_eur": 125,
+    "meeting_rooms": 1,
+    "activities": [
+      "randonnée",
+      "yoga"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v19",
+    "name": "Château de la Loire Dorée",
+    "region": "Centre-Val de Loire",
+    "nearest_city": "Tours",
+    "capacity_min": 30,
+    "capacity_max": 100,
+    "bedrooms": 55,
+    "price_per_person_per_night_eur": 200,
+    "meeting_rooms": 4,
+    "activities": [
+      "dégustation de vins",
+      "vélo",
+      "team building",
+      "golf"
+    ],
+    "unavailable": []
+  },
+  {
+    "id": "v20",
+    "name": "Manoir de Sologne",
+    "region": "Centre-Val de Loire",
+    "nearest_city": "Orléans",
+    "capacity_min": 12,
+    "capacity_max": 36,
+    "bedrooms": 19,
+    "price_per_person_per_night_eur": 155,
+    "meeting_rooms": 1,
+    "activities": [
+      "randonnée",
+      "équitation",
+      "cours de cuisine"
+    ],
+    "unavailable": [
+      {
+        "start": "2027-10-01",
+        "end": "2027-10-31"
+      }
+    ]
+  }
+]
